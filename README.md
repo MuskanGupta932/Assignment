@@ -20,7 +20,7 @@ This repository contains a minimal but functional implementation:
    ```
 
 Default ports:
-- Backend: 5000
+- Backend: 5005
 - Frontend: 5173
 
 RBAC is enforced by passing HTTP headers:
