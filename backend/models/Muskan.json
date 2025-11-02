@@ -1,0 +1,34 @@
+{
+  "name": "Muskan",
+  "fields": [
+    {
+      "name": "Name",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "Roll no.",
+      "type": "number",
+      "required": true
+    },
+    {
+      "name": "department",
+      "type": "string",
+      "required": true
+    }
+  ],
+  "ownerField": "ownerId",
+  "rbac": {
+    "Admin": [
+      "all"
+    ],
+    "Manager": [
+      "create",
+      "read",
+      "update"
+    ],
+    "Viewer": [
+      "read"
+    ]
+  }
+}

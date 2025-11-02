@@ -1,0 +1,34 @@
+{
+  "name": "NIT Delhi",
+  "fields": [
+    {
+      "name": "Name",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "branches",
+      "type": "number",
+      "required": false
+    },
+    {
+      "name": "Students",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "ownerField": "ownerId",
+  "rbac": {
+    "Admin": [
+      "all"
+    ],
+    "Manager": [
+      "create",
+      "read",
+      "update"
+    ],
+    "Viewer": [
+      "read"
+    ]
+  }
+}
